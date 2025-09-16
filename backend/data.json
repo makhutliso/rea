@@ -1,0 +1,36 @@
+{
+  "products": [
+    {
+      "name": "HJDHDH",
+      "category": "CHCH",
+      "price": 23,
+      "quantity": 55,
+      "description": "HH",
+      "id": 1757966740028
+    },
+    {
+      "name": "hh",
+      "category": "kjbj",
+      "price": 14.95,
+      "quantity": 5,
+      "description": "hh",
+      "id": 1757971275036
+    },
+    {
+      "name": "drink",
+      "category": "cold",
+      "price": 17,
+      "quantity": 2,
+      "description": "it is cold",
+      "id": 1757975079897
+    }
+  ],
+  "customers": [
+    {
+      "name": "hhggg",
+      "email": "hhh@gmail.com",
+      "id": 1757965867735
+    }
+  ],
+  "sales": []
+}

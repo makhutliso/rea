@@ -1,0 +1,60 @@
+/* Neon "IT" Section Styles */
+
+.it-section {
+  background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
+  padding: 60px 20px;
+  border-radius: 15px;
+  border: 3px solid #ff4da6;
+  box-shadow: 0 0 20px #ff4da6, inset 0 0 20px #ff4da6;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  font-family: 'Arial Black', sans-serif;
+  color: #fff;
+  animation: pulseBorder 2s infinite alternate;
+}
+
+.it-title {
+  font-size: 4em;
+  font-weight: 900;
+  letter-spacing: 4px;
+  color: #ff4da6;
+  text-shadow: 0 0 10px #ff4da6, 0 0 20px #ff4da6, 0 0 30px #ff4da6;
+  margin-bottom: 20px;
+  animation: flickerText 2s infinite alternate;
+}
+
+.it-description {
+  font-size: 1.6em;
+  max-width: 800px;
+  margin: 0 auto 30px auto;
+  line-height: 1.5;
+  color: #fff;
+  text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 20px #ff4da6, 0 0 30px #ff4da6;
+  animation: flickerText 3s infinite alternate;
+}
+
+.it-image {
+  width: 300px;
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 0 20px #ff4da6, inset 0 0 20px #ff4da6;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.it-image:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 40px #ff4da6, inset 0 0 40px #ff4da6;
+}
+
+/* Animations */
+@keyframes flickerText {
+  0% { opacity: 1; }
+  50% { opacity: 0.8; }
+  100% { opacity: 1; }
+}
+
+@keyframes pulseBorder {
+  0% { border-color: #ff4da6; box-shadow: 0 0 20px #ff4da6, inset 0 0 20px #ff4da6; }
+  100% { border-color: #fff; box-shadow: 0 0 40px #ff4da6, inset 0 0 40px #ff4da6; }
+}
